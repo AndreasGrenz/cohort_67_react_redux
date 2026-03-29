@@ -1,11 +1,6 @@
 import Button from "components/Button/Button";
-import {
-  FeedbackWrapper,
-  FeedbackControl,
-  ButtonWithCount,
-  Count,
-} from "./styles";
 
+import "./styles.css";
 import { type FeedbackProps } from "./types";
 
 function Feedback({
@@ -16,19 +11,19 @@ function Feedback({
   resetResults,
 }: FeedbackProps) {
   return (
-    <FeedbackWrapper>
-      <FeedbackControl>
-        <ButtonWithCount>
+    <div className="feedback-wrapper">
+      <div className="feedback-control">
+        <div className="buttonwithcount-container">
           <Button name="Like" onClick={onLike} />
           <p className="count">{like}</p>
-        </ButtonWithCount>
-        <ButtonWithCount>
+        </div>
+        <div className="buttonwithcount-container">
           <Button name="Dislike" onClick={onDislike} />
-          <Count>{dislike}</Count>
-        </ButtonWithCount>
-      </FeedbackControl>
+          <p className="count">{dislike}</p>
+        </div>
+      </div>
       <Button name="Reset Results" onClick={resetResults} />
-    </FeedbackWrapper>
+    </div>
   );
 }
 
