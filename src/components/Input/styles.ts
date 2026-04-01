@@ -21,6 +21,7 @@ export const InputWrapper = styled.div`
   display: flex;
   flex-direction: column;
   gap: 4px;
+  width: 100%;
 `;
 
 export const InputLabel = styled.label`
@@ -47,5 +48,3 @@ export const ErrorMessage = styled.p`
   height: 20px;
   color: #ff6868ff;
 `;
-
-export const Asterisk = styled.span``;

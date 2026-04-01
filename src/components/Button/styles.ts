@@ -54,4 +54,3 @@ export const ButtonComponent = styled.button<ButtonComponentProps>`
       generateButtonColorOnHover($isRed, disabled)};
   }
 `;
-

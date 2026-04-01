@@ -1,6 +1,5 @@
 import { type InputProps } from "./types";
-import { InputWrapper, InputLabel, InputComponent, ErrorMessage, Asterisk } from "./styles";
-
+import { InputWrapper, InputLabel, InputComponent, ErrorMessage } from "./styles";
 
 function Input({
   id,
@@ -11,12 +10,11 @@ function Input({
   disabled = false,
   error = undefined,
   value,
-  isRequired,
   onChange
 }: InputProps) {
   return (
     <InputWrapper>
-      <InputLabel htmlFor={id}>{label}{isRequired && <Asterisk>*</Asterisk>}</InputLabel>
+      <InputLabel htmlFor={id}>{label}</InputLabel>
       <InputComponent
         id={id}
         name={name}
@@ -25,7 +23,6 @@ function Input({
         disabled={disabled}
         $error={error}
         value={value}
-        
         onChange={onChange}
       />
       {/* Условный рендеринг
@@ -37,4 +34,3 @@ function Input({
 }
 
 export default Input;
-
